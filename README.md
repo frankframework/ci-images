@@ -40,8 +40,8 @@ The image will be created and tagged. You can now [run the container](#run-the-c
 
 #### Download the image
 
-All images are prebuilt on the GitHub Container Registry, but are not publically accassible. 
-This is done becouse we do not want to redistribute the images and to prevent accedental use of them.
+All images are prebuilt on the GitHub Container Registry, but are not publicly accessible. 
+This is done because we do not want to redistribute the images and to prevent accidental use of them.
 This means that you need to be authorized with your GitHub account and have access, before you can download them.
 
 Login by typing:
@@ -62,7 +62,7 @@ For example:
 cd dbms/Postgresql
 ```
 
-Now use Docker compose to build the image defined in the compose file.
+Now use `docker compose` to build the image defined in the compose file.
 
 ```shell
 docker compose build
